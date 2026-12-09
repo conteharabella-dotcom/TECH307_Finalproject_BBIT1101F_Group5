@@ -1,4 +1,4 @@
-# Farm Link Salone – backend
+# Farm Link Salone – backend 
 
 Farm Link Salone is a mobile marketplace that connects farmers in Sierra Leone with buyers. Farmers list their produce with real photos. Buyers order, pay by mobile money, track the delivery, get a receipt and tell the farmer when the goods arrive. Farm Link keeps 1.5% of every sale, taken from the farmer's payout, so the buyer pays nothing extra.
 
